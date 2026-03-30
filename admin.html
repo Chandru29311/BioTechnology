@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal | BioTech Labs</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { background-color: #F8FAFC; display: flex; min-height: 100vh; }
+        .sidebar { width: 300px; background: #0F172A; color: white; padding: 50px 30px; display: flex; flex-direction: column; position: fixed; height: 100vh; z-index: 1000; overflow-y: auto; }
+        .main-content { margin-left: 300px; flex: 1; padding: 60px; }
+        .nav-link { display: flex; align-items: center; gap: 15px; padding: 14px 18px; border-radius: 12px; margin-bottom: 8px; color: #94A3B8; font-weight: 600; transition: all 0.3s ease; }
+        .nav-link:hover, .nav-link.active { background: rgba(59, 130, 246, 0.15); color: #fff; }
+        .nav-link.active i { color: #3B82F6; }
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-bottom: 40px; }
+        .dashboard-card { background: white; padding: 30px; border-radius: 20px; border: 1px solid #E2E8F0; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); }
+        .chart-placeholder { height: 180px; background: #F8FAFC; border-radius: 12px; border: 1px dashed #E2E8F0; margin-top: 25px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+        .chart-bar { position: absolute; bottom: 0; background: var(--primary-gradient); width: 32px; border-radius: 6px 6px 0 0; }
+    </style>
+</head>
+<body>
+    <div class="loader-wrapper" id="loader">
+        <div class="loader-text">Stackly.</div>
+    </div>
+
+    <div class="sidebar-toggle">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <div class="sidebar">
+        <div style="margin-bottom: 60px; text-align: center;">
+            <a href="index.html">
+                <img src="assets/images/logo.webp" alt="Stackly Logo" class="site-logo" style="width: 150px;">
+            </a>
+        </div>
+        <nav style="flex: 1;">
+            <a href="admin.html" class="nav-link active"><i class="fas fa-chart-pie"></i> <span>Analytics</span></a>
+            <a href="404.html" class="nav-link"><i class="fas fa-user-friends"></i> <span>Access Control</span></a>
+            <a href="404.html" class="nav-link"><i class="fas fa-database"></i> <span>System Logs</span></a>
+            <a href="404.html" class="nav-link"><i class="fas fa-wallet"></i> <span>Billing</span></a>
+            <a href="404.html" class="nav-link"><i class="fas fa-cog"></i> <span>Platform Settings</span></a>
+        </nav>
+        <div style="margin-top: auto; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.1);">
+            <a href="login.html" class="nav-link"><i class="fas fa-power-off"></i> <span>Terminate Session</span></a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="dashboard-header flex-responsive" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px;">
+            <div>
+                <h1 style="font-size: 32px; font-weight: 800;">Global System <span class="gradient-text">Overview</span></h1>
+                <p style="color: #64748B; margin-top: 5px;">Real-time platform telemetry and operational metrics.</p>
+            </div>
+            <div class="dashboard-header-actions" style="display: flex; gap: 15px;">
+                <div class="btn-group-mobile" style="display: flex; gap: 15px; width: 100%;">
+                    <button class="btn btn-outline" onclick="window.location.href='404.html'" style="flex: 1; justify-content: center;"><i class="fas fa-file-export"></i> Export PDF</button>
+                    <button class="btn btn-primary" onclick="location.reload()" style="flex: 1; justify-content: center;">Sync Data</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid-3">
+            <div class="dashboard-card">
+                <p style="color: #64748B; font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px;">Active Nodes</p>
+                <h3 style="font-size: 36px; margin-top: 12px; font-weight: 800;">4,192</h3>
+                <div class="chart-placeholder">
+                    <div class="chart-bar" style="height: 45%; left: 15%;"></div>
+                    <div class="chart-bar" style="height: 70%; left: 40%;"></div>
+                    <div class="chart-bar" style="height: 90%; left: 65%;"></div>
+                </div>
+            </div>
+            <div class="dashboard-card">
+                <p style="color: #64748B; font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px;">Platform Rev.</p>
+                <h3 style="font-size: 36px; margin-top: 12px; font-weight: 800;">$92.4K</h3>
+                <div class="chart-placeholder">
+                     <svg width="100%" height="100%" viewBox="0 0 100 40" preserveAspectRatio="none">
+                        <path d="M0,35 Q25,5 50,25 T100,10" fill="none" stroke="url(#grad_admin)" stroke-width="3" stroke-linecap="round" />
+                        <defs>
+                            <linearGradient id="grad_admin" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" style="stop-color:#3B82F6" />
+                                <stop offset="100%" style="stop-color:#3B82F6" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+            <div class="dashboard-card">
+                <p style="color: #64748B; font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px;">Compute Load</p>
+                <h3 style="font-size: 36px; margin-top: 12px; font-weight: 800;">28.4%</h3>
+                <div style="margin-top: 50px; text-align: center;">
+                    <div style="width: 110px; height: 110px; border: 10px solid #F1F5F9; border-top: 10px solid #3B82F6; border-radius: 50%; margin: 0 auto; animation: spin 2s linear infinite;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-bottom: 40px;">
+            <div class="dashboard-card">
+                <h4 style="font-size: 14px; font-weight: 800; color: #64748B; text-transform: uppercase; margin-bottom: 20px;">System Infrastructure</h4>
+                <div style="display: flex; flex-direction: column; gap: 20px;">
+                    <div>
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 13px; font-weight: 700;">
+                            <span>CPU Clusters</span>
+                            <span class="gradient-text">64%</span>
+                        </div>
+                        <div style="height: 6px; background: #F1F5F9; border-radius: 3px; overflow: hidden;">
+                            <div style="width: 64%; height: 100%; background: var(--primary-gradient);"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 13px; font-weight: 700;">
+                            <span>V-RAM Buffer</span>
+                            <span class="gradient-text">42%</span>
+                        </div>
+                        <div style="height: 6px; background: #F1F5F9; border-radius: 3px; overflow: hidden;">
+                            <div style="width: 42%; height: 100%; background: var(--primary-gradient);"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 13px; font-weight: 700;">
+                            <span>Network Bandwidth</span>
+                            <span class="gradient-text">89%</span>
+                        </div>
+                        <div style="height: 6px; background: #F1F5F9; border-radius: 3px; overflow: hidden;">
+                            <div style="width: 89%; height: 100%; background: var(--primary-gradient);"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="dashboard-card">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 25px;">
+                    <h4 style="font-size: 14px; font-weight: 800; color: #64748B; text-transform: uppercase;">Regional Traffic</h4>
+                    <span style="font-size: 11px; font-weight: 800; color: #3B82F6; background: #DBEAFE; padding: 4px 8px; border-radius: 6px;">Live</span>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 15px;">
+                    <div style="display: flex; align-items: center; gap: 12px;">
+                        <span style="width: 8px; height: 8px; background: #3B82F6; border-radius: 50%;"></span>
+                        <span style="flex: 1; font-size: 14px; font-weight: 600;">North America</span>
+                        <span style="font-size: 14px; color: #64748B;">45.2%</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 12px;">
+                        <span style="width: 8px; height: 8px; background: #A855F7; border-radius: 50%;"></span>
+                        <span style="flex: 1; font-size: 14px; font-weight: 600;">European Union</span>
+                        <span style="font-size: 14px; color: #64748B;">32.8%</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 12px;">
+                        <span style="width: 8px; height: 8px; background: #3B82F6; border-radius: 50%;"></span>
+                        <span style="flex: 1; font-size: 14px; font-weight: 600;">Asia Pacific</span>
+                        <span style="font-size: 14px; color: #64748B;">22.0%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="dashboard-card" style="margin-top: 30px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px;">
+                <h3 style="font-weight: 800;">Resource Utilization Trend</h3>
+                <span style="color: #64748B; font-size: 14px; font-weight: 600;">Last 30 Days</span>
+            </div>
+            <div style="height: 280px; background: #FFF; border-radius: 16px; border: 1px solid #E2E8F0; position: relative; overflow: hidden;">
+                <div style="position: absolute; bottom: 0; left: 0; right: 0; display: flex; justify-content: space-around; align-items: flex-end; padding: 0 50px; height: 220px;">
+                    <div style="width: 45px; background: #E2E8F0; height: 42%; border-radius: 8px 8px 0 0;"></div>
+                    <div style="width: 45px; background: #E2E8F0; height: 58%; border-radius: 8px 8px 0 0;"></div>
+                    <div style="width: 45px; background: #E2E8F0; height: 45%; border-radius: 8px 8px 0 0;"></div>
+                    <div style="width: 45px; background: #E2E8F0; height: 80%; border-radius: 8px 8px 0 0;"></div>
+                    <div style="width: 45px; background: var(--primary-gradient); height: 95%; border-radius: 8px 8px 0 0;"></div>
+                    <div style="width: 45px; background: #E2E8F0; height: 65%; border-radius: 8px 8px 0 0;"></div>
+                </div>
+            </div>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 30px;">
+            <div class="dashboard-card">
+                <h3 style="margin-bottom: 25px;">Institutional Inquiry Feed</h3>
+                <div style="display: flex; flex-direction: column; gap: 15px;">
+                    <div style="display: flex; gap: 15px; padding-bottom: 15px; border-bottom: 1px solid #F1F5F9;">
+                        <div style="width: 40px; height: 40px; background: #E0F2FE; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #0369A1; flex-shrink: 0;">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <div>
+                            <p style="font-size: 14px; font-weight: 700; color: #1E293B;">Stanford Genetics Core</p>
+                            <p style="font-size: 12px; color: #64748B;">API integration request for Alpha-Genius v4.</p>
+                        </div>
+                    </div>
+                    <div style="display: flex; gap: 15px; padding-bottom: 15px; border-bottom: 1px solid #F1F5F9;">
+                        <div style="width: 40px; height: 40px; background: #F8FAFC; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #3B82F6; flex-shrink: 0;">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <div>
+                            <p style="font-size: 14px; font-weight: 700; color: #1E293B;">Pfizer Research Lab</p>
+                            <p style="font-size: 12px; color: #64748B;">Sub-molecular synthesis modeling license.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="dashboard-card" style="background: var(--primary-gradient); color: white;">
+                <h3 style="color: white; margin-bottom: 15px;">Global Protocol Lock</h3>
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <i class="fas fa-shield-alt fa-3x" style="opacity: 0.8;"></i>
+                    <div>
+                        <p style="font-weight: 800; font-size: 18px;">ENCRYPTION ACTIVE</p>
+                        <p style="font-size: 12px; opacity: 0.8;">All biological data transmissions are biometrically secured.</p>
+                    </div>
+                </div>
+                <button class="btn" style="margin-top: 25px; background: white; color: #3B82F6; width: 100%; justify-content: center; font-size: 14px; font-weight: 800;">Review Protocols</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>
+
+
+
+
+
+

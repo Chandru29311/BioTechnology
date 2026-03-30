@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+    <!-- Blue transparent gradient background -->
+    <defs>
+        <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#A855F7;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+    <rect width="512" height="512" rx="100" fill="url(#grad)" />
+    <!-- Crisp white helix/connectivity icon -->
+    <path fill="#ffffff" d="M386.3 160H336c-14.7 0-28.7-4.1-41-11.4l-38.6-22.1C244 119.5 229.4 115 214 115H125.7C105 115 88 132 88 152.7c0 14.8 8.6 28.1 21.6 34.6l53 26.5c22.6 11.3 48.7 13.5 72.8 5.4l27.1-9c8.5-2.8 17.5-4.2 26.6-4.2H336c25.4 0 50.1 7.2 71.1 20.8l40.3 25.8c12 7.7 27.6 10.2 41.5 6.6V160h-102.6zM88 359.3c0 14.8 8.6 28.1 21.6 34.6l53 26.5c22.6 11.3 48.7 13.5 72.8 5.4l27.1-9c8.5-2.8 17.5-4.2 26.6-4.2H336c25.4 0 50.1 7.2 71.1 20.8l40.3 25.8c12 7.7 27.6 10.2 41.5 6.6V256h-102.6H336c-14.7 0-28.7-4.1-41-11.4l-38.6-22.1C244 215.5 229.4 211 214 211H125.7C105 211 88 228 88 248.7v110.6z"/>
+</svg>

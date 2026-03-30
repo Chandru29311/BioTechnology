@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | BioTech Labs</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+</head>
+<body>
+    <div class="loader-wrapper" id="loader">
+        <div class="loader-text">Stackly.</div>
+    </div>
+
+    <header class="glass-header">
+        <nav class="container nav-main">
+            <div class="logo">
+                <a href="index.html" style="font-size: 28px; font-weight: 800; display: flex; align-items: center; gap: 12px;">
+                    <img src="assets/images/logo.webp" alt="Logo" class="site-logo">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="service.html" class="gradient-text">Services</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="nav-actions" style="display: flex; gap: 20px;">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <!-- <a href="login.html" class="btn btn-primary">Get Started</a> -->
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero section-padding" style="position: relative; overflow: hidden; display: flex; align-items: center; min-height: 70vh;">
+            <video autoplay loop muted playsinline style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0;">
+                <source src="assets/videos/service_hero.mp4" type="video/mp4">
+            </video>
+            <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; background: rgba(0,0,0,0.3);"></div>
+            <div class="container" data-aos="fade-up" style="position: relative; z-index: 2;">
+                <div style="max-width: 800px;">
+                    <span style="background: rgba(59, 130, 246, 0.2); color: #FFFFFF; padding: 8px 18px; border-radius: 24px; font-weight: 700; font-size: 14px; display: inline-block; margin-bottom: 25px; text-transform: uppercase; letter-spacing: 1px; backdrop-filter: blur(4px);">Technological Ecosystem</span>
+                    <h1 style="line-height: 1.1; margin-bottom: 25px; color: #FFFFFF;">Advanced <span class="gradient-text">Bio-Tech Solutions</span> & AI Integration</h1>
+                    <p style="color: rgba(255,255,255,0.9); font-size: 20px; line-height: 1.6; margin-bottom: 40px; max-width: 650px;">
+                        We provide high-precision biological services powered by the latest breakthroughs in artificial intelligence, from genomic mapping to personalized drug discovery sequences.
+                    </p>
+                    <div style="display: flex; gap: 20px;">
+                        <a href="contact.html" class="btn btn-primary">Schedule a Consultation</a>
+                        <a href="#lab-services" class="btn btn-outline" style="color: #FFFFFF;">Explore Capabilities</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="lab-services" class="section-padding" style="background: #F8FAFC;">
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px;">
+                    <div class="card" data-aos="fade-up" data-aos-delay="100" style="display: flex; flex-direction: column;">
+                        <img src="assets/images/sequencing_service.webp" alt="Sequencing" style="width: 100%; height: 300px; border-radius: 16px; margin-bottom: 30px; object-fit: cover;">
+                        <div style="flex: 1; display: flex; flex-direction: column;">
+                            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px;">
+                                <h3 style="margin: 0;">Genomic Sequencing</h3>
+                                <span style="padding: 6px 14px; background: rgba(59, 130, 246, 0.1); color: #3B82F6; border-radius: 10px; font-weight: 700;">$2.5K / Sample</span>
+                            </div>
+                            <p style="color: var(--text-gray); margin-bottom: 25px; line-height: 1.6;">Ultra-deep whole-genome and targeted exome sequencing with real-time interpretation using our BioPredict engine. Guaranteed high-accuracy data outputs.</p>
+                            <h5 style="margin-bottom: 15px; font-size: 16px;">Key Deliverables:</h5>
+                            <ul style="margin-bottom: 35px; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 15px;">
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #3B82F6; margin-right: 10px;"></i> 30x Avg. Coverage</li>
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #3B82F6; margin-right: 10px;"></i> ISO-9001 Reports</li>
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #3B82F6; margin-right: 10px;"></i> 7-Day Latency</li>
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #3B82F6; margin-right: 10px;"></i> Variant </li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%; justify-content: center;" onclick="window.location.href='404.html'">Initiate Order</button>
+                    </div>
+
+                    <div class="card" data-aos="fade-up" data-aos-delay="200" style="border: 2px solid #3B82F6; display: flex; flex-direction: column;">
+                        <img src="assets/images/lab_management.webp" alt="Lab Management" style="width: 100%; height: 300px; border-radius: 16px; margin-bottom: 30px; object-fit: cover;">
+                        <div style="flex: 1; display: flex; flex-direction: column;">
+                            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px;">
+                                <div style="display: flex; flex-direction: column; gap: 5px;">
+                                    <h3 style="margin: 0;">SaaS Lab OS</h3>
+                                    <span style="font-size: 11px; font-weight: 800; color: #fff; background: var(--primary-gradient); padding: 2px 8px; border-radius: 4px; align-self: flex-start; text-transform: uppercase;">Enterprise Choice</span>
+                                </div>
+                                <span style="padding: 6px 14px; background: rgba(59, 130, 246, 0.1); color: #3B82F6; border-radius: 10px; font-weight: 700;">$500 / Month</span>
+                            </div><br>
+                            <p style="color: var(--text-gray); margin-bottom: 25px; line-height: 1.6;">A complete laboratory information system featuring collaborative workspaces, AI-ready datasets, and automated sample lifecycle tracking.</p>
+                            <h5 style="margin-bottom: 15px; font-size: 16px;">System Modules:</h5>
+                            <ul style="margin-bottom: 35px; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 15px;">
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #3B82F6; margin-right: 10px;"></i> Cloud Seq Storage</li>
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #3B82F6; margin-right: 10px;"></i> Predictive Modeling</li>
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #3B82F6; margin-right: 10px;"></i> Multi-user Auth</li>
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #3B82F6; margin-right: 10px;"></i> REST API Access</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%; justify-content: center;" onclick="window.location.href='404.html'">Request License</button>
+                    </div>
+
+                    <div class="card" data-aos="fade-up" data-aos-delay="300" style="display: flex; flex-direction: column;">
+                        <img src="assets/images/clinical_trials.webp" alt="AI Protein Modeling" style="width: 100%; height: 300px; border-radius: 16px; margin-bottom: 30px; object-fit: cover;">
+                        <div style="flex: 1; display: flex; flex-direction: column;">
+                            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px;">
+                                <h3 style="margin: 0;">Protein Modeling API</h3>
+                                <span style="padding: 6px 14px; background: rgba(59, 130, 246, 0.1); color: #3B82F6; border-radius: 10px; font-weight: 700;">Variable Pricing</span>
+                            </div>
+                            <p style="color: var(--text-gray); margin-bottom: 25px; line-height: 1.6;">An on-demand neural network capable of predicting 3D protein structures from amino acid sequences, facilitating rapid macromolecular docking operations.</p>
+                            <h5 style="margin-bottom: 15px; font-size: 16px;">Core Features:</h5>
+                            <ul style="margin-bottom: 35px; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 15px;">
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #3B82F6; margin-right: 10px;"></i> 98% Topology Accuracy</li>
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #3B82F6; margin-right: 10px;"></i> PDB Export Support</li>
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #3B82F6; margin-right: 10px;"></i> Binding Site </li>
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #3B82F6; margin-right: 10px;"></i> Secure GraphQL </li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%; justify-content: center;" onclick="window.location.href='404.html'">View Documentation</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Specialized Project Solutions -->
+        <section class="section-padding" style="background: #ffffff;">
+            <div class="container">
+                <div style="text-align: center; margin-bottom: 80px;" data-aos="fade-up">
+                    <h2 style="font-size: 42px;">Advanced <span class="gradient-text">Specialized Services</span></h2>
+                    <p style="color: var(--text-gray); margin-top: 20px; font-size: 18px; max-width: 750px; margin-left: auto; margin-right: auto;">
+                        Pushing the boundaries of biological science with high-fidelity computational models and AI-driven laboratory automation.
+                    </p>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px;">
+                    <!-- Card 1 -->
+                    <div class="card" data-aos="fade-up" data-aos-delay="100" style="display: flex; flex-direction: column;">
+                        <img src="assets/images/drug_discovery_service.webp" alt="Drug Discovery" style="width: 100%; height: 300px; border-radius: 16px; margin-bottom: 30px; object-fit: cover;">
+                        <div style="flex: 1; display: flex; flex-direction: column;">
+                            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px;">
+                                <h3 style="margin: 0;">AI Drug Discovery</h3>
+                                <span style="padding: 6px 14px; background: rgba(168, 85, 247, 0.1); color: #A855F7; border-radius: 10px; font-weight: 700;">Project Based</span>
+                            </div>
+                            <p style="color: var(--text-gray); margin-bottom: 25px; line-height: 1.6;">Leveraging deep learning to identify novel molecular targets and accelerate lead optimization by 60%.</p>
+                            <h5 style="margin-bottom: 15px; font-size: 16px;">Expertise Includes:</h5>
+                            <ul style="margin-bottom: 35px; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 15px;">
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #A855F7; margin-right: 10px;"></i> Lead Optimization</li>
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #A855F7; margin-right: 10px;"></i> Toxicity Prediction</li>
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #A855F7; margin-right: 10px;"></i> Target ID</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%; justify-content: center;" onclick="window.location.href='404.html'">Consult with Experts</button>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="card" data-aos="fade-up" data-aos-delay="200" style="display: flex; flex-direction: column;">
+                        <img src="assets/images/proteomics_service.webp" alt="Structural Proteomics" style="width: 100%; height: 300px; border-radius: 16px; margin-bottom: 30px; object-fit: cover;">
+                        <div style="flex: 1; display: flex; flex-direction: column;">
+                            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px;">
+                                <h3 style="margin: 0;">Structural Proteomics</h3>
+                                <span style="padding: 6px 14px; background: rgba(59, 130, 246, 0.1); color: #3B82F6; border-radius: 10px; font-weight: 700;">Lab-on-Demand</span>
+                            </div>
+                            <p style="color: var(--text-gray); margin-bottom: 25px; line-height: 1.6;">High-resolution 3D modeling of protein-ligand interactions using neural folding architectures.</p>
+                            <h5 style="margin-bottom: 15px; font-size: 16px;">Core Modules:</h5>
+                            <ul style="margin-bottom: 35px; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 15px;">
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #3B82F6; margin-right: 10px;"></i> 3D Conformation</li>
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #3B82F6; margin-right: 10px;"></i> Ligand Docking</li>
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #3B82F6; margin-right: 10px;"></i> Solubility Analysis</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%; justify-content: center;" onclick="window.location.href='404.html'">Analyze Sequence</button>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="card" data-aos="fade-up" data-aos-delay="300" style="display: flex; flex-direction: column;">
+                        <img src="assets/images/clinical_virtualization_service.webp" alt="Clinical Virtualization" style="width: 100%; height: 300px; border-radius: 16px; margin-bottom: 30px; object-fit: cover;">
+                        <div style="flex: 1; display: flex; flex-direction: column;">
+                            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px;">
+                                <h3 style="margin: 0;">Clinical Virtualization</h3>
+                                <span style="padding: 6px 14px; background: rgba(245, 158, 11, 0.1); color: #F59E0B; border-radius: 10px; font-weight: 700;">Phase Integration</span>
+                            </div>
+                            <p style="color: var(--text-gray); margin-bottom: 25px; line-height: 1.6;">Digital twin models for predicting patient response and optimizing cohort selection in Phase III trials.</p>
+                            <h5 style="margin-bottom: 15px; font-size: 16px;">Virtual Assets:</h5>
+                            <ul style="margin-bottom: 35px; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 15px;">
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #F59E0B; margin-right: 10px;"></i> Cohort Modeling</li>
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #F59E0B; margin-right: 10px;"></i> Dose Simulation</li>
+                                <li style="font-size: 14px;"><i class="fas fa-check-circle" style="color: #F59E0B; margin-right: 10px;"></i> Safety Benchmarking</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%; justify-content: center;" onclick="window.location.href='404.html'">Virtualize Trial</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Operational Workflow -->
+        <section class="section-padding" style="background: #F8FAFC;">
+            <div class="container">
+                <div style="text-align: center; margin-bottom: 80px;" data-aos="fade-up">
+                    <h2 style="font-size: 42px;">Operational <span class="gradient-text">Laboratory Workflow</span></h2>
+                    <p style="color: var(--text-gray); margin-top: 20px; font-size: 18px; max-width: 750px; margin-left: auto; margin-right: auto;">
+                        Our standardized 4-phase protocol ensures total traceability and computational accuracy for every biological sample.
+                    </p>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 30px;">
+                    <div style="text-align: center; padding: 30px; background: #F8FAFC; border-radius: 20px; position: relative;" data-aos="fade-up" data-aos-delay="100">
+                        <div style="width: 60px; height: 60px; background: #3B82F6; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-weight: 800; font-size: 20px;">1</div>
+                        <h4 style="margin-bottom: 10px;">Accessioning</h4>
+                        <p style="font-size: 14px; color: #64748B;">Secure sample logging and biometric identification.</p>
+                        <i class="fas fa-arrow-right workflow-arrow" style="position: absolute; right: -15px; top: 50%; color: #E2E8F0; display: block;"></i>
+                    </div>
+                    <div style="text-align: center; padding: 30px; background: #F8FAFC; border-radius: 20px; position: relative;" data-aos="fade-up" data-aos-delay="200">
+                        <div style="width: 60px; height: 60px; background: #3B82F6; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-weight: 800; font-size: 20px;">2</div>
+                        <h4 style="margin-bottom: 10px;">Preparation</h4>
+                        <p style="font-size: 14px; color: #64748B;">Automated library prep and reagent titration.</p>
+                        <i class="fas fa-arrow-right workflow-arrow" style="position: absolute; right: -15px; top: 50%; color: #E2E8F0; display: block;"></i>
+                    </div>
+                    <div style="text-align: center; padding: 30px; background: #F8FAFC; border-radius: 20px; position: relative;" data-aos="fade-up" data-aos-delay="300">
+                        <div style="width: 60px; height: 60px; background: #3B82F6; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-weight: 800; font-size: 20px;">3</div>
+                        <h4 style="margin-bottom: 10px;">Sequencing</h4>
+                        <p style="font-size: 14px; color: #64748B;">High-throughput data capture and parity checks.</p>
+                        <i class="fas fa-arrow-right" style="position: absolute; right: -15px; top: 50%; color: #E2E8F0; display: block;"></i>
+                    </div>
+                    <div style="text-align: center; padding: 30px; background: #F8FAFC; border-radius: 20px;" data-aos="fade-up" data-aos-delay="400">
+                        <div style="width: 60px; height: 60px; background: #3B82F6; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-weight: 800; font-size: 20px;">4</div>
+                        <h4 style="margin-bottom: 10px;">AI Analysis</h4>
+                        <p style="font-size: 14px; color: #64748B;">Predictive modeling and clinical insight generation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <a href="index.html" style="display: block; margin-bottom: 20px;">
+                        <img src="assets/images/logo.webp" alt="Stackly Logo" class="footer-logo">
+                    </a>
+                    <p style="max-width: 350px; line-height: 1.6;">Accelerating biological discovery through advanced AI technology and passionate, multi-disciplinary research teams.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="about.html">Our Science</a></li>
+                        <li><a href="contact.html">Contact Hub</a></li>
+                        <li><a href="404.html">Security Portal</a></li>
+                    </ul>
+                </div>
+                <div style="min-width: 300px; height: 180px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,255,255,0.1);">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.835434509374!2d-122.41941548468212!3d37.77492977975948!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c6c8f4459%3A0xb10ed6d9b5050fa5!2sTwitter%20HQ!5e0!3m2!1sen!2sus!4v1632900000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                 &copy; 2026 BioTech Labs International. Empowering science through intelligence. 
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+
+
+
+
+

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioTech Labs | AI-Powered Innovation</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+</head>
+
+<body>
+    <div class="loader-wrapper" id="loader">
+        <div class="loader-text">Stackly.</div>
+    </div>
+
+    <header class="glass-header">
+        <nav class="container nav-main">
+            <div class="logo">
+                <a href="index.html"
+                    style="font-size: 28px; font-weight: 800; display: flex; align-items: center; gap: 12px;">
+                    <img src="assets/images/logo.webp" alt="Logo" class="site-logo">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="gradient-text">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="nav-actions" style="display: flex; gap: 20px;">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <!-- <a href="login.html" class="btn btn-primary">Get Started</a> -->
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero section-padding" style="position: relative; overflow: hidden; display: flex; align-items: center; min-height: 80vh;">
+            <video autoplay loop muted playsinline style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0;">
+                <source src="assets/videos/hero_animation.mp4" type="video/mp4">
+            </video>
+            <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; background: rgba(0,0,0,0.25);"></div>
+            <div class="container" data-aos="fade-up" style="position: relative; z-index: 2;">
+                <span style="background: rgba(255, 255, 255, 0.15); color: #FFFFFF; padding: 8px 18px; border-radius: 24px; font-weight: 600; font-size: 15px; display: inline-block; margin-bottom: 25px; backdrop-filter: blur(4px);">Next-Generation Biotechnology</span>
+                <h1 style="max-width: 900px; line-height: 1.1; color: #FFFFFF;">Pioneering the Future of <span class="gradient-text">Biotech thru AI</span> Innovation</h1>
+                <p style="color: rgba(255,255,255,0.9); font-size: 20px; max-width: 700px; margin-bottom: 50px; line-height: 1.6;">
+                    We are bridging the gap between biological complexity and computational power. Our AI-driven platform accelerates drug discovery, genomic analysis, and clinical trials with unprecedented precision.
+                </p>
+                <div style="display: flex; gap: 25px;">
+                    <a href="login.html" class="btn btn-primary">Start Research Now <i class="fas fa-arrow-right"></i></a>
+                    <a href="404.html" class="btn btn-outline" style="color: #FFFFFF;"><i class="fas fa-play"></i> Watch Process</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="container" style="margin-top: -80px; position: relative; z-index: 10;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 30px;"
+                data-aos="fade-up" data-aos-delay="200">
+                <div class="card">
+                    <h3 style="font-size: 40px;" class="gradient-text">15K+</h3>
+                    <p style="color: var(--text-gray); font-weight: 500;">Genetic Sequences Analyzed</p>
+                </div>
+                <div class="card">
+                    <h3 style="font-size: 40px;" class="gradient-text">640+</h3>
+                    <p style="color: var(--text-gray); font-weight: 500;">Active Research Projects</p>
+                </div>
+                <div class="card">
+                    <h3 style="font-size: 40px;" class="gradient-text">1.2K+</h3>
+                    <p style="color: var(--text-gray); font-weight: 500;">Global Partner Scientists</p>
+                </div>
+                <div class="card">
+                    <h3 style="font-size: 40px;" class="gradient-text">99.9%</h3>
+                    <p style="color: var(--text-gray); font-weight: 500;">AI Prediction Reliability</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Grid -->
+        <section class="section-padding">
+            <div class="container">
+                <div style="margin-bottom: 80px;" data-aos="fade-up">
+                    <h2 style="font-size: 42px;">Cutting-Edge <span class="gradient-text">Core Capabilities</span></h2>
+                    <p style="color: var(--text-gray); margin-top: 20px; font-size: 18px; max-width: 650px;">
+                        Our lab ecosystem is powered by proprietary algorithms that transform raw biological data into
+                        actionable medical insights.
+                    </p>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 40px;">
+                    <div class="card" data-aos="fade-up" data-aos-delay="100" style="display: flex; flex-direction: column;">
+                        <i class="fas fa-microchip gradient-text" style="font-size: 40px; margin-bottom: 25px;"></i>
+                        <h4 style="font-size: 22px; margin-bottom: 15px;">Advanced AI Modeling</h4>
+                        <p style="color: var(--text-gray); line-height: 1.6; flex: 1;">Utilizing neural networks to simulate
+                            protein folding and molecular interactions at scale, reducing lab time by 70%.</p><br>
+                        <a href="service.html" class="btn-feature">Explore Modeling <i class="fas fa-chevron-right" style="font-size: 12px;"></i></a>
+                    </div>
+                    <div class="card" data-aos="fade-up" data-aos-delay="200" style="display: flex; flex-direction: column;">
+                        <i class="fas fa-dna gradient-text" style="font-size: 40px; margin-bottom: 25px;"></i>
+                        <h4 style="font-size: 22px; margin-bottom: 15px;">Precision Genomics</h4>
+                        <p style="color: var(--text-gray); line-height: 1.6; flex: 1;">High-throughput sequencing coupled with
+                            real-time mutation tracking for personalized medicine and rare disease research.</p><br>
+                        <a href="service.html" class="btn-feature">Learn More <i class="fas fa-chevron-right" style="font-size: 12px;"></i></a>
+                    </div>
+                    <div class="card" data-aos="fade-up" data-aos-delay="300" style="display: flex; flex-direction: column;">
+                        <i class="fas fa-vial gradient-text" style="font-size: 40px; margin-bottom: 25px;"></i>
+                        <h4 style="font-size: 22px; margin-bottom: 15px;">Automated LIMS</h4>
+                        <p style="color: var(--text-gray); line-height: 1.6; flex: 1;">Cloud-based Laboratory Information
+                            Management System that synchronizes multi-site experiments with total data integrity.</p><br>
+                        <a href="service.html" class="btn-feature">View Features <i class="fas fa-chevron-right" style="font-size: 12px;"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Innovation Timeline -->
+        <section class="section-padding" style="background: white;">
+            <div class="container">
+                <div style="text-align: center; margin-bottom: 70px;" data-aos="fade-up">
+                    <h2 style="font-size: 42px;">Our <span class="gradient-text">Innovation Timeline</span></h2>
+                    <p
+                        style="color: var(--text-gray); margin-top: 20px; font-size: 18px; max-width: 700px; margin-left: auto; margin-right: auto;">
+                        From initial sequencing breakthroughs to global AI-driven diagnostic networks.
+                    </p>
+                </div>
+                <div style="position: relative; padding-left: 50px; border-left: 4px solid #F1F5F9;">
+                    <div style="margin-bottom: 60px; position: relative;" data-aos="fade-up" data-aos-delay="100">
+                        <div
+                            style="position: absolute; left: -62px; top: 0; width: 20px; height: 20px; background: #3B82F6; border: 4px solid white; border-radius: 50%; box-shadow: var(--shadow-sm);">
+                        </div>
+                        <h4 style="font-size: 20px; font-weight: 800; color: #1E293B; margin-bottom: 10px;">2022:
+                            Foundations in Neural Folding</h4>
+                        <p style="color: var(--text-gray); max-width: 600px;">Initial development of Alpha-Genius, our
+                            first neural network capable of predicting protein folding with 94% accuracy.</p>
+                    </div>
+                    <div style="margin-bottom: 60px; position: relative;" data-aos="fade-up" data-aos-delay="200">
+                        <div
+                            style="position: absolute; left: -62px; top: 0; width: 20px; height: 20px; background: #A855F7; border: 4px solid white; border-radius: 50%; box-shadow: var(--shadow-sm);">
+                        </div>
+                        <h4 style="font-size: 20px; font-weight: 800; color: #1E293B; margin-bottom: 10px;">2024: Global
+                            Genomic Grid Launch</h4>
+                        <p style="color: var(--text-gray); max-width: 600px;">Expansion to 12 global research hubs,
+                            synchronizing lab data in real-time across 4 continents.</p>
+                    </div>
+                    <div style="position: relative;" data-aos="fade-up" data-aos-delay="300">
+                        <div
+                            style="position: absolute; left: -62px; top: 0; width: 20px; height: 20px; background: #3B82F6; border: 4px solid white; border-radius: 50%; box-shadow: var(--shadow-sm);">
+                        </div>
+                        <h4 style="font-size: 20px; font-weight: 800; color: #1E293B; margin-bottom: 10px;">2026:
+                            Precision Medicine Era</h4>
+                        <p style="color: var(--text-gray); max-width: 600px;">Achieving 99.9% prediction reliability and
+                            launching the unified Patient/Researcher portal.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section-padding" style="background: #F8FAFC;">
+            <div class="container"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; align-items: center;">
+                <div data-aos="fade-up">
+                    <h2 style="font-size: 40px; margin-bottom: 25px;">Our Mission to <span
+                            class="gradient-text">Eradicate Disease</span></h2>
+                    <p style="color: var(--text-gray); font-size: 18px; line-height: 1.7; margin-bottom: 30px;">
+                        We believe that the next century of medicine will be written in code. Our goal is to map every
+                        biological pathway and provide researchers with the tools needed to turn incurable diseases into
+                        manageable conditions.
+                    </p>
+                    <ul style="margin-bottom: 40px;">
+                        <li
+                            style="display: flex; gap: 12px; margin-bottom: 15px; align-items: center; color: #1E293B; font-weight: 500;">
+                            <i class="fas fa-check-circle" style="color: #3B82F6;"></i> Multi-stage validation protocols
+                        </li>
+                        <li
+                            style="display: flex; gap: 12px; margin-bottom: 15px; align-items: center; color: #1E293B; font-weight: 500;">
+                            <i class="fas fa-check-circle" style="color: #3B82F6;"></i> Ethical AI framework
+                            implementation
+                        </li>
+                        <li
+                            style="display: flex; gap: 12px; margin-bottom: 15px; align-items: center; color: #1E293B; font-weight: 500;">
+                            <i class="fas fa-check-circle" style="color: #3B82F6;"></i> Open-source research
+                            contributions
+                        </li>
+                    </ul>
+                    <a href="about.html" class="btn btn-primary">Our Full Story</a>
+                </div>
+                <div style="position: relative;" data-aos="fade-up">
+                    <img src="assets/images/mission_home.webp" alt="Research Team"
+                        style="width: 100%; border-radius: 30px; box-shadow: 20px 20px 60px rgba(0,0,0,0.1);">
+                    <div class="glass-effect"
+                        style="position: absolute; bottom: -30px; left: -30px; padding: 25px; border-radius: 20px; color: #1e293b; background: rgba(255,255,255,0.85); box-shadow: var(--shadow-md);">
+                        <p style="font-size: 24px; font-weight: 800; margin-bottom: 5px;">99.8%</p>
+                        <p style="font-size: 14px; font-weight: 600; color: #64748B;">Clinical Validation Rate</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Bio-Security & Ethical Standards -->
+        <section class="section-padding" style="background: white;">
+            <div class="container" style="text-align: center;">
+                <div style="max-width: 800px; margin: 0 auto; margin-bottom: 60px;" data-aos="fade-up">
+                    <h2 style="font-size: 42px;">Uncompromising <span class="gradient-text">Bio-Security</span> Framework</h2>
+                    <p style="color: var(--text-gray); margin-top: 20px; font-size: 18px;">
+                        Patient privacy and genetic sovereignty are our ultimate priorities. All genomic datasets are safeguarded by quantum-resistant encryption and strict HIPAA-compliant architectures.
+                    </p>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+                    <div class="card" data-aos="fade-up" data-aos-delay="100" style="background: #F8FAFC;">
+                        <i class="fas fa-lock gradient-text" style="font-size: 40px; margin-bottom: 20px;"></i>
+                        <h4 style="margin-bottom: 10px;">End-to-End Encryption</h4>
+                        <p style="color: var(--text-gray); font-size: 14px;">AES-256 bit encryption from sequencer to server.</p>
+                    </div>
+                    <div class="card" data-aos="fade-up" data-aos-delay="200" style="background: #F8FAFC;">
+                        <i class="fas fa-shield-alt gradient-text" style="font-size: 40px; margin-bottom: 20px;"></i>
+                        <h4 style="margin-bottom: 10px;">HIPAA & GDPR Compliant</h4>
+                        <p style="color: var(--text-gray); font-size: 14px;">Globally recognized data sovereignty and privacy.</p>
+                    </div>
+                    <div class="card" data-aos="fade-up" data-aos-delay="300" style="background: #F8FAFC;">
+                        <i class="fas fa-fingerprint gradient-text" style="font-size: 40px; margin-bottom: 20px;"></i>
+                        <h4 style="margin-bottom: 10px;">Zero-Trust Access</h4>
+                        <p style="color: var(--text-gray); font-size: 14px;">Biometric multi-factor gating for all researchers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <a href="index.html" style="display: block; margin-bottom: 20px;">
+                        <img src="assets/images/logo.webp" alt="Stackly Logo" class="footer-logo">
+                    </a>
+                    <p style="max-width: 350px; line-height: 1.6;">Accelerating biological discovery through advanced AI
+                        technology and passionate, multi-disciplinary research teams.</p>
+                </div>
+
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="service.html">Service</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="about.html">Our Science</a></li>
+                        <li><a href="contact.html">Contact Hub</a></li>
+                        <li><a href="404.html">Security Portal</a></li>
+                        <li><a href="404.html">API Docs</a></li>
+                    </ul>
+                </div>
+                <div style="min-width: 300px; height: 180px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,255,255,0.1);">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.835434509374!2d-122.41941548468212!3d37.77492977975948!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c6c8f4459%3A0xb10ed6d9b5050fa5!2sTwitter%20HQ!5e0!3m2!1sen!2sus!4v1632900000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 BioTech Labs International. Empowering science through intelligence.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
